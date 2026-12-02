@@ -70,7 +70,7 @@
     "d3-graphviz": "^5.6.0",
     "d3-selection": "^3.0.1",
     "eslint": "10.16.0",
-    "globals": "^17.14.0",
+    "globals": "^17.15.0",
     "husky": "^9.1.7",
     "jest": "^30.5.2",
     "jest-environment-jsdom": "^30.5.2",
