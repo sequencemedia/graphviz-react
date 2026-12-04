@@ -1,6 +1,6 @@
 {
   "name": "@sequencemedia/graphviz-react",
-  "version": "0.2.184",
+  "version": "0.2.185",
   "description": "React component for displaying Graphviz graphs",
   "keywords": [
     "Graphviz",
